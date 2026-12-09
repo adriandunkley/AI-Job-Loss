@@ -1,0 +1,74 @@
+{
+  "BHS": {
+    "total": 230331,
+    "agriculture": 2877,
+    "industry": 30958,
+    "services": 196496
+  },
+  "BLZ": {
+    "total": 167783,
+    "agriculture": 26861,
+    "industry": 26028,
+    "services": 114895
+  },
+  "BRB": {
+    "total": 145423,
+    "agriculture": 2874,
+    "industry": 26331,
+    "services": 116219
+  },
+  "CUB": {
+    "total": 4706941,
+    "agriculture": 744685,
+    "industry": 744247,
+    "services": 3218009
+  },
+  "DOM": {
+    "total": 5494001,
+    "agriculture": 362266,
+    "industry": 1037267,
+    "services": 4094469
+  },
+  "GUY": {
+    "total": 302146,
+    "agriculture": 28095,
+    "industry": 87768,
+    "services": 186283
+  },
+  "HTI": {
+    "total": 4524357,
+    "agriculture": 2004357,
+    "industry": 395166,
+    "services": 2124835
+  },
+  "JAM": {
+    "total": 1486353,
+    "agriculture": 208033,
+    "industry": 253731,
+    "services": 1024589
+  },
+  "LCA": {
+    "total": 94855,
+    "agriculture": 7572,
+    "industry": 15933,
+    "services": 71350
+  },
+  "SUR": {
+    "total": 242001,
+    "agriculture": 18685,
+    "industry": 57238,
+    "services": 166078
+  },
+  "TTO": {
+    "total": 642896,
+    "agriculture": 32063,
+    "industry": 156398,
+    "services": 454435
+  },
+  "VCT": {
+    "total": 42962,
+    "agriculture": 4723,
+    "industry": 10375,
+    "services": 27864
+  }
+}
