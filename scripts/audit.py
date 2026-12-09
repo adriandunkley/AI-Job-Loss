@@ -14,6 +14,10 @@ with (ROOT / "data/employment-national.json").open() as handle:
     national = json.load(handle)
 assert set(national).isdisjoint(employment)
 employment.update(national)
+with (ROOT / "data/employment-territories.json").open() as handle:
+    territory = json.load(handle)
+assert set(territory).isdisjoint(employment)
+employment.update(territory)
 with (ROOT / "results/scenarios.json").open() as handle:
     release = json.load(handle)
 inputs = json.loads(subprocess.check_output([
@@ -57,18 +61,24 @@ rates = [
     tuple(statistics.mean(values) for values in zip(*services)),
 ]
 access = {country["code"]: country["internet"] / 100 for country in inputs["countries"]}
+territory_internet = statistics.median(access.values())
+close(territory_internet * 100, release["territoryInternetBenchmark"])
+access.update({code: territory_internet for code in territory})
 multipliers = {"slower": .75, "central": 1, "faster": 1.25}
 scenario_pairs = 0
 central_ranges = []
 assert set(access) == set(employment)
-assert len(release["entries"]) == len(access) == 16
+assert len(release["entries"]) == len(access) == 35
 
 for country in release["entries"]:
     code = country["code"]
     data = employment[code]
     count = data["total"]
-    weights = [data[key] for key in ("agriculture", "industry", "services")]
-    assert abs(count - sum(weights) - data.get("unclassified", 0)) <= 1
+    if code in territory:
+        weights = [weight if weight is not None else 0 for weight in data["sectorWeights"]]
+    else:
+        weights = [data[key] for key in ("agriculture", "industry", "services")]
+        assert abs(count - sum(weights) - data.get("unclassified", 0)) <= 1
     assert country["baselinePeriod"] == data.get("period", "2025")
     weights = [value / sum(weights) for value in weights]
     assert country["baseline"] == count
@@ -107,7 +117,7 @@ for country in release["entries"]:
             central_ranges.append(tuple(value / count for value in values["grossRange"]))
         scenario_pairs += 1
 
-assert scenario_pairs == 48
+assert scenario_pairs == 105
 for scenario in multipliers:
     employment_total = sum(row["baseline"] for row in release["entries"])
     gross_total = sum(row["results"][scenario]["gross"] for row in release["entries"])
@@ -118,4 +128,4 @@ p = example["inputs"]
 gross = p["baseline"] * p["exposure"] * p["adoption"] * p["substitution"]
 close(gross, example["output"]["gross"])
 close(gross * (1 - p["redeployment"]) - p["baseline"] * p["newWorkRate"], example["output"]["net"])
-print("Reproduced 48 country-scenario pairs and 76,800 draws. Verified sector counts, net change and the working-paper example.")
+print("Reproduced 105 jurisdiction-scenario pairs and 168,000 draws. Verified sector counts, net change and the working-paper example.")

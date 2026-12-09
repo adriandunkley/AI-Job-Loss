@@ -1,0 +1,273 @@
+{
+  "ABW": {
+    "name": "Aruba",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2016",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      0.1,
+      12.7,
+      87.1
+    ],
+    "source": "Aruba Labour Force Survey, table 1",
+    "total": 52545,
+    "unit": "employed people",
+    "url": "https://daoaruba.com/wp-content/uploads/2019/09/Tabelarbeidsmarktcijfers-2015-Nov2024_Def17.0NL-website.pdf#page=1"
+  },
+  "AIA": {
+    "name": "Anguilla",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights. The employment total comes from the 2011 census and the sector mix from the 2009 household survey.",
+    "period": "2011 count / 2009 mix",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      2.5,
+      16.7,
+      46.5
+    ],
+    "source": "Anguilla Statistics Department census findings",
+    "total": 6682,
+    "unit": "employed people",
+    "url": "https://axanewz.com/e-news/?p=5825"
+  },
+  "BLM": {
+    "name": "Saint Barthélemy",
+    "period": "2023",
+    "sectorWeights": [
+      85.17,
+      1828.77,
+      5467.54
+    ],
+    "source": "INSEE Population Census, EMP2",
+    "total": 7381,
+    "unit": "jobs at place of work",
+    "url": "https://www.insee.fr/fr/statistiques/9004581"
+  },
+  "BMU": {
+    "name": "Bermuda",
+    "period": "2024",
+    "sectorWeights": [
+      192,
+      2797,
+      30462
+    ],
+    "source": "Bermuda Employment Briefs 2025, table 2",
+    "total": 33451,
+    "unit": "filled jobs",
+    "url": "https://cloudfront.bernews.com/wp-content/uploads/2025/10/2025-Employment-Briefs.pdf#page=6"
+  },
+  "BQ-BO": {
+    "name": "Bonaire",
+    "note": "Sector weights use published categories. Suppressed counts are outside the sector weights.",
+    "period": "2024",
+    "sectorWeights": [
+      20,
+      2050,
+      12120
+    ],
+    "source": "Statistics Netherlands, Caribbean Netherlands jobs and wages",
+    "total": 14240,
+    "unit": "payroll jobs",
+    "url": "https://www.cbs.nl/en-gb/figures/detail/82519ENG"
+  },
+  "BQ-SA": {
+    "name": "Saba",
+    "note": "Sector weights use published categories. Suppressed counts are outside the sector weights.",
+    "period": "2024",
+    "sectorWeights": [
+      null,
+      50,
+      800
+    ],
+    "source": "Statistics Netherlands, Caribbean Netherlands jobs and wages",
+    "total": 930,
+    "unit": "payroll jobs",
+    "url": "https://www.cbs.nl/en-gb/figures/detail/82519ENG"
+  },
+  "BQ-SE": {
+    "name": "Sint Eustatius",
+    "note": "Sector weights use published categories. Suppressed counts are outside the sector weights.",
+    "period": "2024",
+    "sectorWeights": [
+      null,
+      170,
+      1250
+    ],
+    "source": "Statistics Netherlands, Caribbean Netherlands jobs and wages",
+    "total": 1470,
+    "unit": "payroll jobs",
+    "url": "https://www.cbs.nl/en-gb/figures/detail/82519ENG"
+  },
+  "CUW": {
+    "name": "Curaçao",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2017",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      0.4,
+      15.3,
+      82.1
+    ],
+    "source": "Curaçao Central Bureau of Statistics, Labour Force Survey 2024, table 1",
+    "total": 62834,
+    "unit": "employed people",
+    "url": "https://cuatro.sim-cdn.nl/cbscuracao/uploads/results_labour_force_survey_2024_final_1.pdf#page=7"
+  },
+  "CYM": {
+    "name": "Cayman Islands",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2022",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      0.6,
+      16.6,
+      81.7
+    ],
+    "source": "Cayman Islands Economics and Statistics Office, Compendium of Statistics",
+    "total": 56355,
+    "unit": "employed people",
+    "url": "https://www.eso.ky/storage/right_page_docums/uploadFilePdf/467/The%20Cayman%20Islands%20Compendium%20of%20Statistics%202025.pdf#page=96"
+  },
+  "GLP": {
+    "name": "Guadeloupe",
+    "period": "2023",
+    "sectorSource": "https://www.insee.fr/fr/statistiques/2012798",
+    "sectorWeights": [
+      3.4,
+      13.9,
+      82.6
+    ],
+    "source": "INSEE regional employment estimates",
+    "total": 150200,
+    "unit": "jobs at place of work",
+    "url": "https://www.insee.fr/fr/statistiques/2012800"
+  },
+  "GUF": {
+    "name": "French Guiana",
+    "period": "2023",
+    "sectorSource": "https://www.insee.fr/fr/statistiques/2012798",
+    "sectorWeights": [
+      2.4,
+      13.2,
+      84.5
+    ],
+    "source": "INSEE regional employment estimates",
+    "total": 79600,
+    "unit": "jobs at place of work",
+    "url": "https://www.insee.fr/fr/statistiques/2012800"
+  },
+  "MAF": {
+    "name": "Saint Martin",
+    "period": "2023",
+    "sectorWeights": [
+      41.24,
+      1699.67,
+      9684.65
+    ],
+    "source": "INSEE Population Census, EMP2",
+    "total": 11426,
+    "unit": "jobs at place of work",
+    "url": "https://www.insee.fr/fr/statistiques/9004581"
+  },
+  "MSR": {
+    "name": "Montserrat",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2018",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      6.1,
+      14.4,
+      78.2
+    ],
+    "source": "Montserrat Statistics Department, Labour Force Census, table 25",
+    "total": 2527,
+    "unit": "employed people",
+    "url": "https://statistics.gov.ms/wp-content/uploads/2021/08/Statistics-Conpendium.pdf#page=26"
+  },
+  "MTQ": {
+    "name": "Martinique",
+    "period": "2023",
+    "sectorSource": "https://www.insee.fr/fr/statistiques/2012798",
+    "sectorWeights": [
+      3.9,
+      11.8,
+      84.3
+    ],
+    "source": "INSEE regional employment estimates",
+    "total": 149900,
+    "unit": "jobs at place of work",
+    "url": "https://www.insee.fr/fr/statistiques/2012800"
+  },
+  "PRI": {
+    "name": "Puerto Rico",
+    "note": "Utilities are reported together with transportation and communication and assigned to services.",
+    "period": "2025",
+    "sectorWeights": [
+      16000,
+      167000,
+      981000
+    ],
+    "source": "Puerto Rico Department of Labor, 2025 employment survey, table 5",
+    "total": 1164000,
+    "unit": "employed people",
+    "url": "https://mercadolaboral.pr.gov/lmi/pdf/Grupo%20Trabajador/EMPLEO%20Y%20DESEMPLEO%20EN%20PUERTO%20RICO%20PROMEDIO%20A%C3%91O%20NATURAL%202020.pdf#page=13"
+  },
+  "SXM": {
+    "name": "Sint Maarten",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2017",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      0.4,
+      22.8,
+      67.9
+    ],
+    "source": "Central Bank of Curaçao and Sint Maarten, annual report table 9",
+    "total": 20954,
+    "unit": "employed people",
+    "url": "https://cdn.centralbank.cw/media/annual_reports/20190828_annual_report_2018.pdf#page=34"
+  },
+  "TCA": {
+    "name": "Turks and Caicos Islands",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights. The employment total applies the published 6% unemployment rate to a labour force of 25,418.",
+    "period": "2017",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      1.1,
+      11.1,
+      87.6
+    ],
+    "source": "Turks and Caicos Economic Bulletin, chart 31 and table 20",
+    "total": 23893,
+    "unit": "estimated employed people",
+    "url": "https://mof.gov.tc/pressoffice/images/docs/2012-2021%20Economic%20Bulletin%20v3.pdf#page=68"
+  },
+  "VGB": {
+    "name": "British Virgin Islands",
+    "note": "ECLAC groups mining with agriculture. Unclassified or unreported industries are outside the sector weights.",
+    "period": "2015",
+    "sectorSource": "https://repositorio.cepal.org/server/api/core/bitstreams/f56609dd-7d08-4036-a059-64b13838721f/content#page=25",
+    "sectorWeights": [
+      1.4,
+      12,
+      86.5
+    ],
+    "source": "British Virgin Islands Budget in Brief, 2019",
+    "total": 20038,
+    "unit": "employment records",
+    "url": "https://bvi.gov.vg/sites/default/files/resources/budget_in_brief_2019_newsletter.pdf#page=4"
+  },
+  "VIR": {
+    "name": "United States Virgin Islands",
+    "note": "Mining is reported with agriculture. Utilities are reported with transportation and assigned to services.",
+    "period": "2020",
+    "sectorWeights": [
+      261,
+      6077,
+      29272
+    ],
+    "source": "U.S. Census, selected economic characteristics by island",
+    "total": 35610,
+    "unit": "employed civilian residents",
+    "url": "https://www.uvi.edu/files/documents/Research_and_Public_Service/ECC/SRI/2020CensusUSVISelectedEconomicCharacteristicsbyIsland.pdf#page=3"
+  }
+}

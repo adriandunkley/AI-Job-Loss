@@ -33,7 +33,7 @@ function scaleJobCounts(estimate, total) {
       gross: sector.displaced * total,
       newWork: sector.created * total,
       net: (sector.created - sector.displaced) * total,
-      lossRate: sector.displaced / sector.employmentShare,
+      lossRate: sector.employmentShare > 0 ? sector.displaced / sector.employmentShare : null,
     })).sort((a, b) => b.gross - a.gross),
   };
 }
