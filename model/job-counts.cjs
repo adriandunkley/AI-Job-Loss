@@ -1,8 +1,9 @@
 const sectorKeys = ["agriculture", "industry", "services"];
 
 /**
- * Feed a single ILO vintage into the published model. The three reported
- * sector totals can differ from the headline total by one person due to rounding.
+ * Feed the published employment total and sector counts into the model. The three reported
+ * sector totals exclude unclassified records. The reported counts can differ
+ * from the headline total by one record due to rounding.
  */
 function applyEmploymentBaseline(country, baseline) {
   if (!Number.isFinite(baseline.total) || baseline.total <= 0) {
@@ -13,7 +14,8 @@ function applyEmploymentBaseline(country, baseline) {
     throw new Error("Missing sector employment for " + country.code);
   }
   const sectorTotal = counts.reduce((sum, count) => sum + count, 0);
-  if (Math.abs(sectorTotal - baseline.total) > 1) {
+  const unclassified = baseline.unclassified ?? 0;
+  if (!Number.isFinite(unclassified) || unclassified < 0 || Math.abs(sectorTotal + unclassified - baseline.total) > 1) {
     throw new Error("Sector employment does not match the baseline for " + country.code);
   }
   return { ...country, shares: counts.map(count => 100 * count / sectorTotal) };

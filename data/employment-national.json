@@ -1,0 +1,26 @@
+{
+  "ATG": {
+    "total": 47429, "agriculture": 1055, "industry": 7102, "services": 39221, "unclassified": 50,
+    "period": "2018", "unit": "employed people",
+    "source": "Antigua and Barbuda Labour Force Survey, table 6.4.4",
+    "url": "https://statistics.gov.ag/wp-content/uploads/2020/10/2018-Antigua-and-Barbuda-LFS-Report.pdf#page=55"
+  },
+  "DMA": {
+    "total": 27750, "agriculture": 4236, "industry": 5093, "services": 17817, "unclassified": 604,
+    "period": "2011", "unit": "employed people",
+    "source": "Dominica Population and Housing Census, table 7.7",
+    "url": "https://stats.gov.dm/wp-content/uploads/2020/04/2011-Population-and-Housing-Census.pdf#page=41"
+  },
+  "GRD": {
+    "total": 51159, "agriculture": 3534, "industry": 9105, "services": 30328, "unclassified": 8193,
+    "period": "Q2 2025", "unit": "employed people",
+    "source": "Grenada Labour Force Survey, table 5",
+    "url": "https://stats.gov.gd/wp-content/uploads/2025/10/2025Q2_LFS_Basic_Tables_Results.pdf#page=6"
+  },
+  "KNA": {
+    "total": 32598, "agriculture": 414, "industry": 5717, "services": 26467, "unclassified": 0,
+    "period": "2017", "unit": "social security employment records",
+    "source": "St. Christopher and Nevis Social Security Board, CEDAW/C/KNA/5-9, table 6",
+    "url": "https://digitallibrary.un.org/record/3888835?ln=en"
+  }
+}

@@ -4,12 +4,14 @@ const { join } = require("node:path");
 const { countries, project } = require("../model/cairme-country-model.js");
 const { applyEmploymentBaseline, scaleJobCounts } = require("../model/job-counts.cjs");
 const { jlm } = require("../model/models.js");
-const employment = require("../data/employment-2025.json");
+const iloEmployment = require("../data/employment-2025.json");
+const nationalEmployment = require("../data/employment-national.json");
 
 const scenarios = ["slower", "central", "faster"];
 const entries = countries.map(country => {
-  if (!Object.hasOwn(employment, country.code)) return { code: country.code, name: country.name, status: "missing comparable sector inputs" };
-  const baseline = employment[country.code];
+  const national = nationalEmployment[country.code];
+  const baseline = national ?? iloEmployment[country.code];
+  assert.ok(baseline, "Missing employment baseline for " + country.code);
   const updated = applyEmploymentBaseline(country, baseline);
   const results = Object.fromEntries(scenarios.map(scenario => {
     const estimate = project(updated, scenario);
@@ -23,19 +25,23 @@ const entries = countries.map(country => {
       ...counts,
     }];
   }));
-  return { code: country.code, name: country.name, baseline: baseline.total, results };
+  return { code: country.code, name: country.name, baseline: baseline.total, baselinePeriod: national?.period ?? "2025", baselineUnit: national?.unit ?? "employed people", results };
 });
 const examples = {
   workforce: { baseline: 10000, exposure: .29, adoption: .5, substitution: .3, redeployment: .5, newWorkRate: .01 },
 };
 const result = jlm({ n: 10000, e: .29, a: .5, s: .3, r: .5, g: .01 });
 assert.deepEqual(result, { gross: 435, redep: 217.5, newJobs: 100, net: 117.5 });
-assert.equal(entries.filter(row => row.results).length, 12);
-assert.equal(entries.filter(row => !row.results).length, 4);
-const output = JSON.stringify({ employmentYear: 2025, horizonYears: 5, simulationDrawsPerScenario: 1600, entries, workingPaperExample: { inputs: examples.workforce, output: result } }, null, 2) + "\n";
+assert.equal(entries.length, 16);
+const regional = Object.fromEntries(scenarios.map(scenario => {
+  const employment = entries.reduce((sum, row) => sum + row.baseline, 0);
+  const gross = entries.reduce((sum, row) => sum + row.results[scenario].gross, 0);
+  return [scenario, { employment, gross, grossRate: gross / employment }];
+}));
+const output = JSON.stringify({ scenarioStart: 2025, scenarioEnd: 2030, horizonYears: 5, simulationDrawsPerScenario: 1600, regional, entries, workingPaperExample: { inputs: examples.workforce, output: result } }, null, 2) + "\n";
 if (process.argv.includes("--check")) {
   assert.equal(output, readFileSync(join(__dirname, "../results/scenarios.json"), "utf8"));
-  console.log("Verified all 36 country-scenario results, sector sums and the working-paper example.");
+  console.log("Verified all 48 country-scenario results, sector sums and the working-paper example.");
 } else {
   process.stdout.write(output);
 }

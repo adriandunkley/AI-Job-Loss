@@ -10,6 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 with (ROOT / "data/employment-2025.json").open() as handle:
     employment = json.load(handle)
+with (ROOT / "data/employment-national.json").open() as handle:
+    national = json.load(handle)
+assert set(national).isdisjoint(employment)
+employment.update(national)
 with (ROOT / "results/scenarios.json").open() as handle:
     release = json.load(handle)
 inputs = json.loads(subprocess.check_output([
@@ -56,18 +60,16 @@ access = {country["code"]: country["internet"] / 100 for country in inputs["coun
 multipliers = {"slower": .75, "central": 1, "faster": 1.25}
 scenario_pairs = 0
 central_ranges = []
-assert set(access) - set(employment) == {"ATG", "DMA", "GRD", "KNA"}
+assert set(access) == set(employment)
 assert len(release["entries"]) == len(access) == 16
 
 for country in release["entries"]:
     code = country["code"]
-    if code not in employment:
-        assert "results" not in country
-        continue
     data = employment[code]
     count = data["total"]
     weights = [data[key] for key in ("agriculture", "industry", "services")]
-    assert abs(count - sum(weights)) <= 1
+    assert abs(count - sum(weights) - data.get("unclassified", 0)) <= 1
+    assert country["baselinePeriod"] == data.get("period", "2025")
     weights = [value / sum(weights) for value in weights]
     assert country["baseline"] == count
     for scenario, m in multipliers.items():
@@ -105,11 +107,15 @@ for country in release["entries"]:
             central_ranges.append(tuple(value / count for value in values["grossRange"]))
         scenario_pairs += 1
 
-assert scenario_pairs == 36
+assert scenario_pairs == 48
+for scenario in multipliers:
+    employment_total = sum(row["baseline"] for row in release["entries"])
+    gross_total = sum(row["results"][scenario]["gross"] for row in release["entries"])
+    close(gross_total / employment_total, release["regional"][scenario]["grossRate"])
 assert all(max(a, c) <= min(b, d) for (a, b), (c, d) in itertools.combinations(central_ranges, 2))
 example = release["workingPaperExample"]
 p = example["inputs"]
 gross = p["baseline"] * p["exposure"] * p["adoption"] * p["substitution"]
 close(gross, example["output"]["gross"])
 close(gross * (1 - p["redeployment"]) - p["baseline"] * p["newWorkRate"], example["output"]["net"])
-print("Reproduced 36 country-scenario pairs and 57,600 draws. Verified sector counts, net change and the working-paper example.")
+print("Reproduced 48 country-scenario pairs and 76,800 draws. Verified sector counts, net change and the working-paper example.")

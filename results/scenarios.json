@@ -1,17 +1,167 @@
 {
-  "employmentYear": 2025,
+  "scenarioStart": 2025,
+  "scenarioEnd": 2030,
   "horizonYears": 5,
   "simulationDrawsPerScenario": 1600,
+  "regional": {
+    "slower": {
+      "employment": 18238985,
+      "gross": 635149.1554158061,
+      "grossRate": 0.034823711704122025
+    },
+    "central": {
+      "employment": 18238985,
+      "gross": 846865.540554408,
+      "grossRate": 0.04643161560549603
+    },
+    "faster": {
+      "employment": 18238985,
+      "gross": 1058581.9256930104,
+      "grossRate": 0.058039519506870065
+    }
+  },
   "entries": [
     {
       "code": "ATG",
       "name": "Antigua and Barbuda",
-      "status": "missing comparable sector inputs"
+      "baseline": 47429,
+      "baselinePeriod": "2018",
+      "baselineUnit": "employed people",
+      "results": {
+        "slower": {
+          "grossRate": 0.038892018244300816,
+          "newWorkRate": 0.017754877493947076,
+          "adoptionRate": 0.3792413977031248,
+          "newWorkRange": [
+            490.3052377962272,
+            1504.676557719938
+          ],
+          "gross": 1844.6095333089434,
+          "newWork": 842.0960846604158,
+          "net": -1002.5134486485275,
+          "grossRange": [
+            1165.8603263114173,
+            2917.9574364715577
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8278314829667778,
+              "gross": 1672.7588437994104,
+              "newWork": 719.3420100067937,
+              "net": -953.4168337926167,
+              "lossRate": 0.042603710778731915
+            },
+            {
+              "name": "Industry",
+              "share": 0.1499007978386593,
+              "gross": 155.0625845744528,
+              "newWork": 110.16966102785851,
+              "net": -44.8929235465943,
+              "lossRate": 0.02181017278190671
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.022267719194562878,
+              "gross": 16.788104935080014,
+              "newWork": 12.58441362576375,
+              "net": -4.2036913093162624,
+              "lossRate": 0.015895784671789696
+            }
+          ]
+        },
+        "central": {
+          "grossRate": 0.05185602432573441,
+          "newWorkRate": 0.023673169991929435,
+          "adoptionRate": 0.5056551969374997,
+          "newWorkRange": [
+            657.4816636522618,
+            2006.177290722415
+          ],
+          "gross": 2459.4793777452574,
+          "newWork": 1122.7947795472212,
+          "net": -1336.6845981980362,
+          "grossRange": [
+            1611.764012597457,
+            3916.7642828173425
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8278314829667778,
+              "gross": 2230.3451250658804,
+              "newWork": 959.1226800090582,
+              "net": -1271.2224450568224,
+              "lossRate": 0.056804947704975885
+            },
+            {
+              "name": "Industry",
+              "share": 0.1499007978386593,
+              "gross": 206.75011276593708,
+              "newWork": 146.892881370478,
+              "net": -59.85723139545909,
+              "lossRate": 0.02908023037587561
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.022267719194562878,
+              "gross": 22.384139913440013,
+              "newWork": 16.779218167684995,
+              "net": -5.604921745755014,
+              "lossRate": 0.02119437956238626
+            }
+          ]
+        },
+        "faster": {
+          "grossRate": 0.06482003040716802,
+          "newWorkRate": 0.02959146248991179,
+          "adoptionRate": 0.6320689961718746,
+          "newWorkRange": [
+            817.1753963270454,
+            2507.794262866563
+          ],
+          "gross": 3074.3492221815723,
+          "newWork": 1403.4934744340262,
+          "net": -1670.8557477475458,
+          "grossRange": [
+            1943.1005438523616,
+            4863.262394119262
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8278314829667778,
+              "gross": 2787.9314063323504,
+              "newWork": 1198.9033500113226,
+              "net": -1589.028056321028,
+              "lossRate": 0.07100618463121985
+            },
+            {
+              "name": "Industry",
+              "share": 0.1499007978386593,
+              "gross": 258.4376409574213,
+              "newWork": 183.61610171309746,
+              "net": -74.82153924432384,
+              "lossRate": 0.03635028796984451
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.022267719194562878,
+              "gross": 27.98017489180002,
+              "newWork": 20.974022709606245,
+              "net": -7.006152182193771,
+              "lossRate": 0.026492974452982827
+            }
+          ]
+        }
+      }
     },
     {
       "code": "BHS",
       "name": "The Bahamas",
       "baseline": 230331,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.04484547252754102,
@@ -145,6 +295,8 @@
       "code": "BRB",
       "name": "Barbados",
       "baseline": 145423,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.037488023025630576,
@@ -278,6 +430,8 @@
       "code": "BLZ",
       "name": "Belize",
       "baseline": 167783,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.036861609426204506,
@@ -411,6 +565,8 @@
       "code": "CUB",
       "name": "Cuba",
       "baseline": 4706941,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.03433670782391759,
@@ -543,12 +699,144 @@
     {
       "code": "DMA",
       "name": "Dominica",
-      "status": "missing comparable sector inputs"
+      "baseline": 27750,
+      "baselinePeriod": "2011",
+      "baselineUnit": "employed people",
+      "results": {
+        "slower": {
+          "grossRate": 0.03676028647719896,
+          "newWorkRate": 0.017873441920145065,
+          "adoptionRate": 0.4036793875312499,
+          "newWorkRange": [
+            296.0882298302158,
+            901.1792490663851
+          ],
+          "gross": 1020.0979497422711,
+          "newWork": 495.98801328402556,
+          "net": -524.1099364582456,
+          "grossRange": [
+            671.7881199712947,
+            1637.381779760115
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.6563397922345834,
+              "gross": 825.9618459250463,
+              "newWork": 355.191100402212,
+              "net": -470.7707455228343,
+              "lossRate": 0.04534905729669317
+            },
+            {
+              "name": "Industry",
+              "share": 0.18761511824946583,
+              "gross": 120.86783992365704,
+              "newWork": 85.87480332604117,
+              "net": -34.99303659761587,
+              "lossRate": 0.02321560157692218
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.15604508951595078,
+              "gross": 73.2682638935677,
+              "newWork": 54.92210955577239,
+              "net": -18.346154337795316,
+              "lossRate": 0.01692009537856374
+            }
+          ]
+        },
+        "central": {
+          "grossRate": 0.04901371530293194,
+          "newWorkRate": 0.023831255893526755,
+          "adoptionRate": 0.5382391833749999,
+          "newWorkRange": [
+            379.8603571222986,
+            1193.9639151434133
+          ],
+          "gross": 1360.1305996563615,
+          "newWork": 661.3173510453674,
+          "net": -698.8132486109939,
+          "grossRange": [
+            875.4125669600585,
+            2168.86899524184
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.6563397922345834,
+              "gross": 1101.2824612333952,
+              "newWork": 473.58813386961606,
+              "net": -627.6943273637792,
+              "lossRate": 0.06046540972892423
+            },
+            {
+              "name": "Industry",
+              "share": 0.18761511824946583,
+              "gross": 161.1571198982094,
+              "newWork": 114.49973776805489,
+              "net": -46.65738213015451,
+              "lossRate": 0.030954135435896243
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.15604508951595078,
+              "gross": 97.69101852475693,
+              "newWork": 73.22947940769652,
+              "net": -24.461539117060408,
+              "lossRate": 0.022560127171418316
+            }
+          ]
+        },
+        "faster": {
+          "grossRate": 0.061267144128664935,
+          "newWorkRate": 0.029789069866908442,
+          "adoptionRate": 0.6727989792187499,
+          "newWorkRange": [
+            493.4803830503597,
+            1501.9654151106422
+          ],
+          "gross": 1700.1632495704519,
+          "newWork": 826.6466888067092,
+          "net": -873.5165607637426,
+          "grossRange": [
+            1119.6468666188243,
+            2728.969632933525
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.6563397922345834,
+              "gross": 1376.603076541744,
+              "newWork": 591.98516733702,
+              "net": -784.6179092047239,
+              "lossRate": 0.0755817621611553
+            },
+            {
+              "name": "Industry",
+              "share": 0.18761511824946583,
+              "gross": 201.4463998727618,
+              "newWork": 143.1246722100686,
+              "net": -58.32172766269316,
+              "lossRate": 0.03869266929487031
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.15604508951595078,
+              "gross": 122.11377315594618,
+              "newWork": 91.53684925962065,
+              "net": -30.57692389632553,
+              "lossRate": 0.0282001589642729
+            }
+          ]
+        }
+      }
     },
     {
       "code": "DOM",
       "name": "Dominican Republic",
       "baseline": 5494001,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.04167458912798063,
@@ -681,12 +969,144 @@
     {
       "code": "GRD",
       "name": "Grenada",
-      "status": "missing comparable sector inputs"
+      "baseline": 51159,
+      "baselinePeriod": "Q2 2025",
+      "baselineUnit": "employed people",
+      "results": {
+        "slower": {
+          "grossRate": 0.03522742870658224,
+          "newWorkRate": 0.01682613291103791,
+          "adoptionRate": 0.37109540109374983,
+          "newWorkRange": [
+            523.5119275157534,
+            1574.705367071724
+          ],
+          "gross": 1802.200025200041,
+          "newWork": 860.8081335957884,
+          "net": -941.3918916042526,
+          "grossRange": [
+            1150.1298101368805,
+            2905.2902088079286
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.7058440198291713,
+              "gross": 1505.3866067468925,
+              "newWork": 647.3663741481145,
+              "net": -858.0202325987782,
+              "lossRate": 0.04168859527274483
+            },
+            {
+              "name": "Industry",
+              "share": 0.21190681220471524,
+              "gross": 231.36406436206525,
+              "newWork": 164.3807280444094,
+              "net": -66.98333631765583,
+              "lossRate": 0.021341696516901553
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.08224916796611353,
+              "gross": 65.44935409108292,
+              "newWork": 49.061031403264515,
+              "net": -16.388322687818413,
+              "lossRate": 0.015554347769531685
+            }
+          ]
+        },
+        "central": {
+          "grossRate": 0.04696990494210966,
+          "newWorkRate": 0.022434843881383882,
+          "adoptionRate": 0.4947938681249998,
+          "newWorkRange": [
+            665.378547827716,
+            2105.525825126624
+          ],
+          "gross": 2402.9333669333882,
+          "newWork": 1147.744178127718,
+          "net": -1255.18918880567,
+          "grossRange": [
+            1508.9091187980252,
+            3822.77918418463
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.7058440198291713,
+              "gross": 2007.1821423291906,
+              "newWork": 863.1551655308194,
+              "net": -1144.0269767983712,
+              "lossRate": 0.05558479369699312
+            },
+            {
+              "name": "Industry",
+              "share": 0.21190681220471524,
+              "gross": 308.48541914942035,
+              "newWork": 219.17430405921255,
+              "net": -89.31111509020778,
+              "lossRate": 0.02845559535586874
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.08224916796611353,
+              "gross": 87.26580545477725,
+              "newWork": 65.41470853768602,
+              "net": -21.851096917091226,
+              "lossRate": 0.020739130359375583
+            }
+          ]
+        },
+        "faster": {
+          "grossRate": 0.05871238117763708,
+          "newWorkRate": 0.02804355485172985,
+          "adoptionRate": 0.6184923351562498,
+          "newWorkRange": [
+            872.5198791929225,
+            2624.5089451195404
+          ],
+          "gross": 3003.6667086667353,
+          "newWork": 1434.6802226596474,
+          "net": -1568.986486007088,
+          "grossRange": [
+            1916.8830168948011,
+            4842.150348013215
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.7058440198291713,
+              "gross": 2508.977677911488,
+              "newWork": 1078.9439569135243,
+              "net": -1430.033720997964,
+              "lossRate": 0.0694809921212414
+            },
+            {
+              "name": "Industry",
+              "share": 0.21190681220471524,
+              "gross": 385.60677393677537,
+              "newWork": 273.9678800740157,
+              "net": -111.6388938627597,
+              "lossRate": 0.035569494194835925
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.08224916796611353,
+              "gross": 109.08225681847158,
+              "newWork": 81.76838567210754,
+              "net": -27.313871146364026,
+              "lossRate": 0.025923912949219478
+            }
+          ]
+        }
+      }
     },
     {
       "code": "GUY",
       "name": "Guyana",
       "baseline": 302146,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.036520232684628784,
@@ -820,6 +1240,8 @@
       "code": "HTI",
       "name": "Haiti",
       "baseline": 4524357,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.023772584279534784,
@@ -953,6 +1375,8 @@
       "code": "JAM",
       "name": "Jamaica",
       "baseline": 1486353,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.03961461797658904,
@@ -1085,12 +1509,144 @@
     {
       "code": "KNA",
       "name": "Saint Kitts and Nevis",
-      "status": "missing comparable sector inputs"
+      "baseline": 32598,
+      "baselinePeriod": "2017",
+      "baselineUnit": "social security employment records",
+      "results": {
+        "slower": {
+          "grossRate": 0.039723766904033536,
+          "newWorkRate": 0.018252368018919468,
+          "adoptionRate": 0.39010272651562483,
+          "newWorkRange": [
+            344.2316374297044,
+            1079.9058648193861
+          ],
+          "gross": 1294.9153535376852,
+          "newWork": 594.9906926807369,
+          "net": -699.9246608569484,
+          "grossRange": [
+            808.5623357070688,
+            2050.5325347998437
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8119209767470398,
+              "gross": 1159.886229309978,
+              "newWork": 498.78970579879496,
+              "net": -661.096523511183,
+              "lossRate": 0.0438238647867147
+            },
+            {
+              "name": "Industry",
+              "share": 0.17537885759862568,
+              "gross": 128.25979620353996,
+              "newWork": 91.12667836683434,
+              "net": -37.13311783670562,
+              "lossRate": 0.022434807801913585
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.01270016565433462,
+              "gross": 6.769328024167358,
+              "newWork": 5.07430851510758,
+              "net": -1.695019509059778,
+              "lossRate": 0.016351033874800382
+            }
+          ]
+        },
+        "central": {
+          "grossRate": 0.05296502253871139,
+          "newWorkRate": 0.024336490691892625,
+          "adoptionRate": 0.5201369686874998,
+          "newWorkRange": [
+            477.66130597148316,
+            1468.8551849902908
+          ],
+          "gross": 1726.5538047169139,
+          "newWork": 793.3209235743158,
+          "net": -933.232881142598,
+          "grossRange": [
+            1119.7894449764922,
+            2769.0291134200866
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8119209767470398,
+              "gross": 1546.5149724133041,
+              "newWork": 665.0529410650598,
+              "net": -881.4620313482442,
+              "lossRate": 0.058431819715619594
+            },
+            {
+              "name": "Industry",
+              "share": 0.17537885759862568,
+              "gross": 171.01306160471995,
+              "newWork": 121.5022378224458,
+              "net": -49.510823782274166,
+              "lossRate": 0.029913077069218117
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.01270016565433462,
+              "gross": 9.02577069888981,
+              "newWork": 6.765744686810106,
+              "net": -2.260026012079704,
+              "lossRate": 0.021801378499733844
+            }
+          ]
+        },
+        "faster": {
+          "grossRate": 0.06620627817338924,
+          "newWorkRate": 0.030420613364865786,
+          "adoptionRate": 0.6501712108593748,
+          "newWorkRange": [
+            573.719395716174,
+            1799.8431080323098
+          ],
+          "gross": 2158.1922558961423,
+          "newWork": 991.6511544678949,
+          "net": -1166.5411014282474,
+          "grossRange": [
+            1347.6038928451144,
+            3417.554224666406
+          ],
+          "sectors": [
+            {
+              "name": "Services",
+              "share": 0.8119209767470398,
+              "gross": 1933.1437155166302,
+              "newWork": 831.316176331325,
+              "net": -1101.827539185305,
+              "lossRate": 0.0730397746445245
+            },
+            {
+              "name": "Industry",
+              "share": 0.17537885759862568,
+              "gross": 213.76632700589997,
+              "newWork": 151.87779727805724,
+              "net": -61.888529727842716,
+              "lossRate": 0.03739134633652265
+            },
+            {
+              "name": "Agriculture",
+              "share": 0.01270016565433462,
+              "gross": 11.282213373612263,
+              "newWork": 8.457180858512634,
+              "net": -2.8250325150996294,
+              "lossRate": 0.027251723124667303
+            }
+          ]
+        }
+      }
     },
     {
       "code": "LCA",
       "name": "Saint Lucia",
       "baseline": 94855,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.03565512964019569,
@@ -1224,6 +1780,8 @@
       "code": "VCT",
       "name": "Saint Vincent and the Grenadines",
       "baseline": 42962,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.0353902974012697,
@@ -1357,6 +1915,8 @@
       "code": "SUR",
       "name": "Suriname",
       "baseline": 242001,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.0391943513989302,
@@ -1490,6 +2050,8 @@
       "code": "TTO",
       "name": "Trinidad and Tobago",
       "baseline": 642896,
+      "baselinePeriod": "2025",
+      "baselineUnit": "employed people",
       "results": {
         "slower": {
           "grossRate": 0.03854679687876907,
